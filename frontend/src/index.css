@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Simple, Clean, Modern Design */
+:root {
+  --bg: #FFFFFF;
+  --bg-gray: #F9FAFB;
+  --text: #111827;
+  --text-light: #6B7280;
+  --border: #E5E7EB;
+  --blue: #3B82F6;
+  --blue-dark: #2563EB;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: var(--bg-gray);
+  color: var(--text);
+}
